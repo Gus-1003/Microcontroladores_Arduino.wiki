@@ -47,3 +47,29 @@ Arduino – Teoria e Projetos. Érica, 2015.
 * Robótica;
 * Monitoramento e controle; 
 * Internet das coisas (IoT);
+
+# Componentes da disciplina:
+* Plataforma de prototipação: 
+    1. Arduino;
+* Sensores:
+    1. Temperatura;
+    2. Umidade;
+    3. Pressão;
+    4. Som;
+    5. Distância;
+    6. Objetos;
+    7. Gases;
+    8. Luminosidade;			
+    9. Aceleração;
+    10. Carga;
+    11. Posição;
+    12. Chuva;
+* Funcionalides do sistema:
+    1. Bluetooth;
+    2. Ethernet;
+    3. Wi-fi;
+    4. Zigbee;
+* Componentes agregados:
+    1. USB host;
+    2. sd card;
+    3. gps;
