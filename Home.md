@@ -27,10 +27,8 @@ Bookman, 2015.
 * STEVAN JR, S. L.; SILVA, R. A. Automação e Instrumentação Industrial com
 Arduino – Teoria e Projetos. Érica, 2015.
 * BLUM, J. Explorando o Arduino. Alta Books, 2016.
-* OLIVEIRA, S. Internet das Coisas com ESP8266, Arduino e Raspberry Pi. Novatec,
-2017.
-* JAVED, A. Criando projetos com Arduino para a Internet das Coisas. Novatec,
-2017.
+* OLIVEIRA, S. Internet das Coisas com ESP8266, Arduino e Raspberry Pi. Novatec, 2017.
+* JAVED, A. Criando projetos com Arduino para a Internet das Coisas. Novatec, 2017.
 
 # Sites Interessantes:
 * Projetos:
