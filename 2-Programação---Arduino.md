@@ -34,39 +34,39 @@
 
 ## Bibliotecas Arduino:
 * Fornecem informações extras para Sketches;
-			# Facilitam acesso a novos sensores;
-			# Atalhos ou facilidades na manipulação dos dados;
+     * Facilitam acesso a novos sensores;
+     * Atalhos ou facilidades na manipulação dos dados;
 * No ambiente de desenvolvimento já existe algumas instaladas mas pode-se instalar outras;
 * Há também a possibilidade da criação de bibliotecas;
 
 ## Funções Principais:
 * Setup ():
-			# Incialização das variáveis e os modos dos pinos;
-			# É executada uma única vez;
+     * Inicialização das variáveis e os modos dos pinos;
+     * É executada uma única vez;
 * Loop():
-			# Bloco executado enquanto o Arduino tiver energia;
-			# Controle contínuo do ambiente;
+     * Bloco executado enquanto o Arduino tiver energia;
+     * Controle contínuo do ambiente;
 ## Operadores:
 * Lógicos:
-			# E - and - (&&);
-			# ou - OR - (||);
-			# Não - Not - (!);
+     * E - and - (&&);
+     * ou - OR - (||);
+     * Não - Not - (!);
 
-* Equivalencia:
-			# Igualdade (==);
-			# Desigualdade (!=);
-			# menor que (<);
-			# maior que (>);
-			# menor ou igual (<=);
-			# maior ou igual (>=);
+* Equivalência:
+     * Igualdade (==);
+     * Desigualdade (!=);
+     * menor que (<);
+     * maior que (>);
+     * menor ou igual (<=);
+     * maior ou igual (>=);
 
 * Aritméticos:
-			# Soma (+);
-			# Subtração (-);
-			# Multiplicação (*);
-			# Divisão (/);
-			# Resto (%);
-			# Atribuição (=);
+     * Soma (+);
+     * Subtração (-);
+     * Multiplicação (*);
+     * Divisão (/);
+     * Resto (%);
+     * Atribuição (=);
 ## Comandos:
 		- if / else
 			if (input < 500){
